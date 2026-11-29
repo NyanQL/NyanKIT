@@ -1,3 +1,0 @@
-NyanQL/NyanQL_* filter=lfs diff=lfs merge=lfs -text
-Nyan8/Nyan8_* filter=lfs diff=lfs merge=lfs -text
-NyanPUI/NyanPUI_* filter=lfs diff=lfs merge=lfs -text
